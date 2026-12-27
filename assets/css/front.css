@@ -1,16 +1,38 @@
-/* Legacy and new version */
-.kc-support-box,
-.kcdobo-support-box {
-  background:#f9f9f9;
-  border-left:4px solid #0070ba;
-  padding:15px 20px;
-  margin-top:40px;
-  border-radius:4px;
-  box-shadow:0 2px 6px rgba(0,0,0,0.05);
-  font-family:system-ui,sans-serif;
-  font-size:.95em; line-height:1.6;
+.kcdobo-box {
+  --kc-ink:#183435; --kc-accent:#09675e; --kc-line:#c6ddd9;
+  --kc-btn:#08675e; --kc-on-btn:#fff;
+  box-sizing:border-box; width:100%; min-width:0; margin:2em 0 1em;
+  font:normal .97rem/1.6 system-ui,sans-serif; text-align:start;
+  color:var(--kc-ink); overflow-wrap:anywhere; letter-spacing:normal;
 }
-.kc-support-box a,
-.kcdobo-support-box a { color:#0070ba; font-weight:700; text-decoration:none; }
-.kc-support-box a:hover,
-.kcdobo-support-box a:hover { text-decoration:underline; }
+.kcdobo-box * {box-sizing:border-box}
+.kcdobo-box .kcdobo-intro {display:flex; align-items:flex-start; gap:.9em; margin:0 0 .85em}
+.kcdobo-box .kcdobo-intro>div {min-width:0}
+.kcdobo-box .kcdobo-title {display:block; font-size:1.18em; line-height:1.35; margin-bottom:.35em; color:inherit}
+.kcdobo-box p {margin:.3em 0; color:inherit; font:inherit}
+.kcdobo-box a, .kcdobo-box a:visited, .kcdobo-box a:link {color:var(--kc-accent); font-weight:650; text-decoration:underline; text-underline-offset:.2em}
+.kcdobo-box .kcdobo-action {display:inline-flex; align-items:center; max-width:100%; margin:.18em .6em .18em 0; min-height:40px}
+.kcdobo-box .kcdobo-wallet {padding-top:1em; margin-top:1em; border-top:1px solid var(--kc-line)}
+.kcdobo-box .kcdobo-address {display:flex; align-items:center; gap:.55em; flex-wrap:wrap; margin:.55em 0}
+.kcdobo-box code.kc-addr {display:block; background:transparent; color:inherit; white-space:normal; overflow-wrap:anywhere; font:normal .89em/1.5 ui-monospace,monospace; padding:0; min-width:0}
+.kcdobo-box button.kc-copy {color:var(--kc-accent); border:1px solid var(--kc-line); padding:.35em .8em; background:transparent; font:600 .85em/1.35 system-ui,sans-serif; border-radius:.55em; min-height:38px; text-transform:none; letter-spacing:normal; cursor:pointer}
+.kcdobo-box summary {cursor:pointer; font-size:.9em; color:var(--kc-accent); padding:.35em 0}
+.kcdobo-box details img {display:block; margin-top:.4em; width:160px; max-width:100%; height:auto; background:#fff}
+.kcdobo-box :is(button,a,summary):focus-visible {outline:3px solid var(--kc-accent); outline-offset:3px}
+.kcdobo-box button.kc-copy:hover, .kcdobo-box a.kcdobo-action:hover {text-decoration:underline; text-underline-offset:.2em}
+.kcdobo-classic {--kc-ink:#262b31; --kc-accent:#005d9d; --kc-line:#d8dfe5; background:#f9f9f9; border-left:4px solid #0070ba; padding:15px 20px; border-radius:4px; box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.kcdobo-classic .kcdobo-title {display:inline; font-size:1em}
+.kcdobo-classic a.kcdobo-action {display:flex; width:fit-content; min-height:32px; text-decoration:none}
+.kcdobo-minimal {--kc-ink:inherit; --kc-accent:currentColor; --kc-line:currentColor; padding:1.3em 0 .75em; border-block:1px solid; font-family:inherit}
+.kcdobo-minimal .kcdobo-title {font-family:Georgia,serif; font-size:1.35em}
+.kcdobo-minimal .kcdobo-wallet {border:0; padding:0; margin:.8em 0 0}
+.kcdobo-card,.kcdobo-dark {padding:clamp(16px,3vw,30px); border-radius:18px}
+.kcdobo-card {background:#f2fbf8; border:1px solid #b2d8d1; box-shadow:0 4px 12px rgba(9,65,57,.06)}
+.kcdobo-dark {--kc-ink:#edf2fa; --kc-accent:#ffd29c; --kc-line:#48566b; --kc-btn:#ffd29c; --kc-on-btn:#192435; background:linear-gradient(115deg,#182637,#24384e)}
+.kcdobo-heart {display:grid; flex:none; place-items:center; background:var(--kc-btn); color:var(--kc-on-btn); border-radius:50%; font-size:1.3em; width:2.1em; height:2.1em}
+:is(.kcdobo-card,.kcdobo-dark) a.kcdobo-action {background:var(--kc-btn); color:var(--kc-on-btn); border-radius:10px; text-decoration:none; padding:.6em 1em; min-height:44px; font-size:.92em}
+@media(max-width:480px){
+  .kcdobo-box .kcdobo-intro {flex-direction:column; gap:.6em}
+  :is(.kcdobo-card,.kcdobo-dark) a.kcdobo-action {width:100%; justify-content:center; margin-right:0}
+  .kcdobo-box button.kc-copy {min-height:44px}
+}

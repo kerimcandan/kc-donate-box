@@ -1,0 +1,277 @@
+# KC Donate Box de_AT
+# GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: KC Donate Box 1.7.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 18:15+0100\n"
+"PO-Revision-Date: 2026-12-27 18:15+0100\n"
+"Last-Translator: KC Donate Box\n"
+"Language: de_AT\n"
+"Language-Team: de_AT\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: includes/admin.php:34
+msgid "Visibility"
+msgstr "Sichtbarkeit"
+
+#: includes/admin.php:35
+msgid "Use global settings"
+msgstr "Globale Einstellungen übernehmen"
+
+#: includes/admin.php:36
+msgid "Always show"
+msgstr "Immer anzeigen"
+
+#: includes/admin.php:37
+msgid "Always hide"
+msgstr "Immer ausblenden"
+
+#: includes/admin.php:71
+msgid "Access denied."
+msgstr "Zugriff verweigert."
+
+#: includes/admin.php:75
+msgid "Confirm the reset first."
+msgstr "Bitte zuerst das Zurücksetzen bestätigen."
+
+#: includes/admin.php:113
+msgid "All"
+msgstr "Alle"
+
+#: includes/admin.php:114
+msgid "Only selected"
+msgstr "Nur ausgewählte"
+
+#: includes/admin.php:115
+msgid "All except selected"
+msgstr "Alle außer den ausgewählten"
+
+#: includes/admin.php:116
+msgid "None"
+msgstr "Keine"
+
+#: includes/admin.php:118
+msgid "Pages"
+msgstr "Seiten"
+
+#: includes/admin.php:118
+msgid "Post categories"
+msgstr "Beitragskategorien"
+
+#: includes/admin.php:136
+msgid "Enabled"
+msgstr "Aktiv"
+
+#: includes/admin.php:138
+msgid "Label"
+msgstr "Beschriftung"
+
+#: includes/admin.php:144
+msgid "Currency"
+msgstr "Währung"
+
+#: includes/admin.php:148
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: includes/admin.php:151
+msgid "Custom scheme"
+msgstr "Eigenes URI-Schema"
+
+#: includes/admin.php:154
+msgid "Wallet address"
+msgstr "Wallet-Adresse"
+
+#: includes/admin.php:158
+msgid "QR mode"
+msgstr "QR-Modus"
+
+#: includes/admin.php:159
+msgid "Uploaded image"
+msgstr "Hochgeladenes Bild"
+
+#: includes/admin.php:160
+msgid "Auto (qrserver.com)"
+msgstr "Automatisch (qrserver.com)"
+
+#: includes/admin.php:161
+msgid "Do not show"
+msgstr "Nicht anzeigen"
+
+#: includes/admin.php:163
+msgid "Show copy button"
+msgstr "Kopierbutton anzeigen"
+
+#: includes/admin.php:166
+msgid "QR image URL"
+msgstr "URL des QR-Bildes"
+
+#: includes/admin.php:169
+msgid "Choose image"
+msgstr "Bild auswählen"
+
+#: includes/admin.php:172
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/admin.php:191
+msgid "Appearance"
+msgstr "Darstellung"
+
+#: includes/admin.php:192
+msgid "Enable donation box"
+msgstr "Spendenbox aktivieren"
+
+#: includes/admin.php:196
+msgid "Classic"
+msgstr "Klassisch"
+
+#: includes/admin.php:197
+msgid "Minimal"
+msgstr "Schlicht"
+
+#: includes/admin.php:198
+msgid "Card"
+msgstr "Karte"
+
+#: includes/admin.php:199
+msgid "Dark"
+msgstr "Dunkel"
+
+#: includes/admin.php:208
+msgid "Box title"
+msgstr "Überschrift"
+
+#: includes/admin.php:209
+msgid "Message"
+msgstr "Nachricht"
+
+#: includes/admin.php:212
+msgid "Display settings"
+msgstr "Anzeigeoptionen"
+
+#: includes/admin.php:214
+msgid "Single posts"
+msgstr "Einzelne Beiträge"
+
+#: includes/admin.php:215
+msgid "One box after the category listing"
+msgstr "Eine Box am Ende der Kategorieliste"
+
+#: includes/admin.php:219
+msgid ""
+"A matching excluded category hides the post. Individual editor settings "
+"take priority."
+msgstr ""
+"Eine ausgeschlossene Kategorie blendet die Box im Beitrag aus. Die "
+"Einstellung im Editor hat Vorrang."
+
+#: includes/admin.php:223
+msgid "Links"
+msgstr "Links"
+
+#: includes/admin.php:223
+msgid "Wallets"
+msgstr "Wallets"
+
+#: includes/admin.php:225
+msgid ""
+"Auto loads the QR image from api.qrserver.com. The service receives the "
+"wallet URI and the visitor’s IP address when the image loads."
+msgstr ""
+"Im Automatikmodus wird das QR-Bild von api.qrserver.com geladen. Dabei "
+"erhält der Dienst die Wallet-URI und die IP-Adresse des Besuchers."
+
+#: includes/admin.php:229
+msgid "Add link"
+msgstr "Link hinzufügen"
+
+#: includes/admin.php:229
+msgid "Add wallet"
+msgstr "Wallet hinzufügen"
+
+#: includes/admin.php:233
+msgid "Export / Import"
+msgstr "Export / Import"
+
+#: includes/admin.php:234
+msgid "Export settings (JSON)"
+msgstr "Einstellungen exportieren (JSON)"
+
+#: includes/admin.php:237
+msgid "Import JSON on save. Check the recipients first."
+msgstr "JSON beim Speichern importieren. Bitte vorher die Empfänger prüfen."
+
+#: includes/admin.php:245
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+#: includes/admin.php:252
+msgid "Manual placement"
+msgstr "Manuell einfügen"
+
+#: includes/admin.php:259 includes/admin.php:264
+msgid "Reset settings"
+msgstr "Einstellungen zurücksetzen"
+
+#: includes/admin.php:263
+msgid "Remove all configured recipients and restore defaults."
+msgstr "Alle Empfänger entfernen und die Standardeinstellungen wiederherstellen."
+
+#: includes/display.php:139
+msgid "Add a link or wallet to display the box."
+msgstr "Füge einen Link oder eine Wallet hinzu, um die Box anzuzeigen."
+
+#: includes/display.php:159
+msgid "Crypto"
+msgstr "Krypto"
+
+#. translators: %s: cryptocurrency name.
+#: includes/display.php:161
+#, php-format, python-format
+msgid "Donate with %s"
+msgstr "Mit %s spenden"
+
+#: includes/display.php:178
+msgid "Copied"
+msgstr "Kopiert"
+
+#: includes/display.php:178
+msgid "Copy manually"
+msgstr "Manuell kopieren"
+
+#: includes/display.php:178
+msgid "Copy"
+msgstr "Kopieren"
+
+#: includes/display.php:182
+msgid "Show QR code"
+msgstr "QR-Code anzeigen"
+
+#: includes/display.php:183
+msgid "Crypto QR code"
+msgstr "QR-Code für die Wallet"
+
+#: includes/display.php:186
+msgid "QR images are not loaded in the preview."
+msgstr "QR-Bilder werden in der Vorschau nicht geladen."
+
+#: includes/settings.php:16
+msgid "Support my work"
+msgstr "Unterstütze meine Arbeit"
+
+#: includes/settings.php:17
+msgid "If this helped you, consider supporting my work."
+msgstr "Wenn dir dieser Beitrag geholfen hat, kannst du meine Arbeit unterstützen."
+
+#: includes/settings.php:185
+msgid "Invalid settings or URL. Your previous settings were kept."
+msgstr ""
+"Ungültige Einstellungen oder URL. Die bisherigen Einstellungen bleiben "
+"erhalten."
+

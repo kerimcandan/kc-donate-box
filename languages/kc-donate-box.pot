@@ -1,0 +1,267 @@
+# KC Donate Box translation template
+# GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: KC Donate Box 1.7.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 18:15+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: includes/admin.php:34
+msgid "Visibility"
+msgstr ""
+
+#: includes/admin.php:35
+msgid "Use global settings"
+msgstr ""
+
+#: includes/admin.php:36
+msgid "Always show"
+msgstr ""
+
+#: includes/admin.php:37
+msgid "Always hide"
+msgstr ""
+
+#: includes/admin.php:71
+msgid "Access denied."
+msgstr ""
+
+#: includes/admin.php:75
+msgid "Confirm the reset first."
+msgstr ""
+
+#: includes/admin.php:113
+msgid "All"
+msgstr ""
+
+#: includes/admin.php:114
+msgid "Only selected"
+msgstr ""
+
+#: includes/admin.php:115
+msgid "All except selected"
+msgstr ""
+
+#: includes/admin.php:116
+msgid "None"
+msgstr ""
+
+#: includes/admin.php:118
+msgid "Pages"
+msgstr ""
+
+#: includes/admin.php:118
+msgid "Post categories"
+msgstr ""
+
+#: includes/admin.php:136
+msgid "Enabled"
+msgstr ""
+
+#: includes/admin.php:138
+msgid "Label"
+msgstr ""
+
+#: includes/admin.php:144
+msgid "Currency"
+msgstr ""
+
+#: includes/admin.php:148
+msgid "Custom"
+msgstr ""
+
+#: includes/admin.php:151
+msgid "Custom scheme"
+msgstr ""
+
+#: includes/admin.php:154
+msgid "Wallet address"
+msgstr ""
+
+#: includes/admin.php:158
+msgid "QR mode"
+msgstr ""
+
+#: includes/admin.php:159
+msgid "Uploaded image"
+msgstr ""
+
+#: includes/admin.php:160
+msgid "Auto (qrserver.com)"
+msgstr ""
+
+#: includes/admin.php:161
+msgid "Do not show"
+msgstr ""
+
+#: includes/admin.php:163
+msgid "Show copy button"
+msgstr ""
+
+#: includes/admin.php:166
+msgid "QR image URL"
+msgstr ""
+
+#: includes/admin.php:169
+msgid "Choose image"
+msgstr ""
+
+#: includes/admin.php:172
+msgid "Remove"
+msgstr ""
+
+#: includes/admin.php:191
+msgid "Appearance"
+msgstr ""
+
+#: includes/admin.php:192
+msgid "Enable donation box"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Classic"
+msgstr ""
+
+#: includes/admin.php:197
+msgid "Minimal"
+msgstr ""
+
+#: includes/admin.php:198
+msgid "Card"
+msgstr ""
+
+#: includes/admin.php:199
+msgid "Dark"
+msgstr ""
+
+#: includes/admin.php:208
+msgid "Box title"
+msgstr ""
+
+#: includes/admin.php:209
+msgid "Message"
+msgstr ""
+
+#: includes/admin.php:212
+msgid "Display settings"
+msgstr ""
+
+#: includes/admin.php:214
+msgid "Single posts"
+msgstr ""
+
+#: includes/admin.php:215
+msgid "One box after the category listing"
+msgstr ""
+
+#: includes/admin.php:219
+msgid ""
+"A matching excluded category hides the post. Individual editor settings take "
+"priority."
+msgstr ""
+
+#: includes/admin.php:223
+msgid "Links"
+msgstr ""
+
+#: includes/admin.php:223
+msgid "Wallets"
+msgstr ""
+
+#: includes/admin.php:225
+msgid ""
+"Auto loads the QR image from api.qrserver.com. The service receives the "
+"wallet URI and the visitor’s IP address when the image loads."
+msgstr ""
+
+#: includes/admin.php:229
+msgid "Add link"
+msgstr ""
+
+#: includes/admin.php:229
+msgid "Add wallet"
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Export / Import"
+msgstr ""
+
+#: includes/admin.php:234
+msgid "Export settings (JSON)"
+msgstr ""
+
+#: includes/admin.php:237
+msgid "Import JSON on save. Check the recipients first."
+msgstr ""
+
+#: includes/admin.php:245
+msgid "Live preview"
+msgstr ""
+
+#: includes/admin.php:252
+msgid "Manual placement"
+msgstr ""
+
+#: includes/admin.php:259 includes/admin.php:264
+msgid "Reset settings"
+msgstr ""
+
+#: includes/admin.php:263
+msgid "Remove all configured recipients and restore defaults."
+msgstr ""
+
+#: includes/display.php:139
+msgid "Add a link or wallet to display the box."
+msgstr ""
+
+#: includes/display.php:159
+msgid "Crypto"
+msgstr ""
+
+#. translators: %s: cryptocurrency name.
+#: includes/display.php:161
+#, php-format
+msgid "Donate with %s"
+msgstr ""
+
+#: includes/display.php:178
+msgid "Copied"
+msgstr ""
+
+#: includes/display.php:178
+msgid "Copy manually"
+msgstr ""
+
+#: includes/display.php:178
+msgid "Copy"
+msgstr ""
+
+#: includes/display.php:182
+msgid "Show QR code"
+msgstr ""
+
+#: includes/display.php:183
+msgid "Crypto QR code"
+msgstr ""
+
+#: includes/display.php:186
+msgid "QR images are not loaded in the preview."
+msgstr ""
+
+#: includes/settings.php:16
+msgid "Support my work"
+msgstr ""
+
+#: includes/settings.php:17
+msgid "If this helped you, consider supporting my work."
+msgstr ""
+
+#: includes/settings.php:185
+msgid "Invalid settings or URL. Your previous settings were kept."
+msgstr ""

@@ -1,51 +1,84 @@
-(function ($) {
+(function () {
   'use strict';
+  const form = document.getElementById('kcdobo-form');
+  if (!form) return;
+  const preview = document.getElementById('kcdobo-preview');
+  let timer;
+  let revision = 0;
 
-  // PHP'den gelen sablonlar
-  var CFG = window.kcdobo_admin || {};
-  var linkTmpl   = CFG.link_row_tmpl   || '';
-  var cryptoTmpl = CFG.crypto_row_tmpl || '';
-
-  // Add Link
-  $(document).on('click', '#kcdobo-add-link', function () {
-    var $rep = $('#kcdobo-links-repeater');
-    if (!$rep.length || !linkTmpl) return;
-    var i = $rep.children('.kcdobo-link-row').length;
-    var html = linkTmpl.split('__INDEX__').join(String(i));
-    $rep.append($(html));
-  });
-
-  // Remove Link
-  $(document).on('click', '#kcdobo-links-repeater .kcdobo-remove-link', function () {
-    $(this).closest('.kcdobo-link-row').remove();
-  });
-
-  // Add Crypto
-  $(document).on('click', '#kcdobo-add-crypto', function () {
-    var $rep = $('#kcdobo-crypto-repeater');
-    if (!$rep.length || !cryptoTmpl) return;
-    var i = $rep.children('.kcdobo-crypto-row').length;
-    var html = cryptoTmpl.split('__INDEX__').join(String(i));
-    $rep.append($(html));
-  });
-
-  // Remove Crypto
-  $(document).on('click', '#kcdobo-crypto-repeater .kcdobo-remove-crypto', function () {
-    $(this).closest('.kcdobo-crypto-row').remove();
-  });
-
-  // Media picker
-  $(document).on('click', '.kcdobo-media-btn', function (e) {
-    e.preventDefault();
-    var $btn = $(this);
-    var target = $('#' + $btn.data('target'));
-    if (!target.length) return;
-
-    var frame = wp.media({ title: 'Choose image', multiple: false, library: { type: 'image' } });
-    frame.on('select', function () {
-      var att = frame.state().get('selection').first().toJSON();
-      target.val(att.url);
+  function refreshFields() {
+    form.querySelectorAll('.kcdobo-filter').forEach(group => {
+      group.querySelector('.kcdobo-items').hidden =
+        !['include', 'exclude'].includes(group.querySelector('select').value);
     });
-    frame.open();
+    form.querySelectorAll('.kcdobo-row').forEach(row => {
+      const upload = row.querySelector('.kcdobo-upload');
+      if (!upload) return;
+      upload.hidden = row.querySelector('[name$="[qr_mode]"]').value !== 'upload';
+      row.querySelector('.kcdobo-scheme').hidden =
+        row.querySelector('[name$="[type]"]').value !== 'custom';
+    });
+  }
+  function update() {
+    refreshFields();
+    clearTimeout(timer);
+    const current = ++revision;
+    const box = preview.querySelector('.kcdobo-box');
+    const chosen = form.querySelector('[name="kcdobo_options[style]"]:checked').value;
+    if (box) {
+      box.className = 'kc-donate-box kcdobo-box kcdobo-' + chosen +
+        (chosen === 'classic' ? ' kc-support-box' : '');
+    }
+    timer = setTimeout(async () => {
+      const body = new FormData(form);
+      body.set('action', 'kcdobo_preview');
+      body.set('token', form.dataset.token);
+      body.delete('kcdobo_options[__import_json]');
+      try {
+        const response = await fetch(window.ajaxurl, { method: 'POST', body });
+        const result = await response.json();
+        if (current !== revision) return;
+        if (!result.success || typeof result.data !== 'string') throw new Error();
+        preview.innerHTML = result.data;
+        preview.classList.remove('kcdobo-stale');
+      } catch (error) {
+        if (current === revision) preview.classList.add('kcdobo-stale');
+      }
+    }, 350);
+  }
+  form.querySelectorAll('.kcdobo-repeater').forEach(group => {
+    let next = group.querySelectorAll('.kcdobo-row').length;
+    const template = group.querySelector('template');
+    group.querySelector('.kcdobo-add').addEventListener('click', () => {
+      const fragment = template.content.cloneNode(true);
+      fragment.querySelectorAll('[name]').forEach(input => {
+        input.name = input.name.replace('__INDEX__', String(next));
+      });
+      const first = fragment.querySelector('input[type="text"]');
+      group.insertBefore(fragment, template);
+      next++;
+      update();
+      if (first) first.focus();
+    });
+    group.addEventListener('click', event => {
+      const row = event.target.closest('.kcdobo-row');
+      if (!row) return;
+      if (event.target.closest('.kcdobo-remove')) {
+        row.remove();
+        update();
+      }
+      if (event.target.closest('.kcdobo-pick')) {
+        const frame = wp.media({ multiple: false, library: { type: 'image' } });
+        frame.on('select', () => {
+          row.querySelector('[name$="[qr_url]"]').value = frame.state().get('selection').first().get('url');
+          update();
+        });
+        frame.open();
+      }
+    });
   });
-})(jQuery);
+  form.addEventListener('input', update);
+  form.addEventListener('change', update);
+  preview.addEventListener('click', event => event.preventDefault());
+  refreshFields();
+})();
